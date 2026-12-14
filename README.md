@@ -1,5 +1,8 @@
 # Lapis Lazuli AI Assistant
 
+> [!WARNING]
+> This project is no longer maintained and has been archived. It still works as is, but it will not get updates or fixes.
+
 Lapis Lazuli is an Obsidian plugin that brings context-aware AI chat and git-style edit previews directly into your Markdown notes. It lets you ask questions about the active note, request edits from multiple AI providers, and accept or reject proposed changes before they are written to the file.
 
 ## Features
